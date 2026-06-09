@@ -1,0 +1,35 @@
+{
+  "name": "@sudonym-btc/marketplace-location-h3",
+  "version": "0.1.0",
+  "description": "H3-backed marketplace location provider for NMDK.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sudonym-btc/marketplace-location-h3-ts.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@sudonym-btc/marketplace-location-interface": "file:../marketplace-location-interface-ts",
+    "h3-js": "^4.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
