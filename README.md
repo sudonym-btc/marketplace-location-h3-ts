@@ -2,6 +2,16 @@
 
 H3-backed marketplace location provider for NMDK.
 
+## Docs
+
+Package-owned docs live in [`docs`](docs/README.md). Start with
+[`docs/getting-started.md`](docs/getting-started.md) and regenerate the API
+reference with:
+
+```sh
+npm run docs:api
+```
+
 The constructor accepts two upstream resolvers:
 
 - `addressToCoordinates`: address string to `{ lat, lng }`
