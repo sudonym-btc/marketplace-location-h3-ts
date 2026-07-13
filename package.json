@@ -22,10 +22,11 @@
     "check": "tsc --noEmit",
     "docs": "npm run docs:api",
     "docs:api": "typedoc --plugin typedoc-plugin-markdown --tsconfig tsconfig.json --name \"Marketplace Location H3\" --out docs/reference --readme none --githubPages false --hideBreadcrumbs true --hidePageHeader true src/index.ts",
-    "test": "npm run build && node --test test/*.test.mjs"
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
   },
   "dependencies": {
-    "@sudonym-btc/marketplace-location-interface": "file:../marketplace-location-interface-ts",
+    "@sudonym-btc/marketplace-location-interface": "0.1.0",
     "h3-js": "^4.4.0"
   },
   "devDependencies": {
